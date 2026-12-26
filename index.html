@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Kalkulator</title>
+</head>
+
+<body>
+    <div class="container">
+        <form class="calculator" name="calc">
+            <input type="text" name="txt" class="value" readonly>
+            <span class="num clear" onclick="calc.txt.value = ''">C</span>
+            <span class="num" onclick="backspace()">⌫</span>
+            <span class="num" onclick="Random()">Rand</span>
+            <span class="num" onclick="Mc()">MC</span>
+            <span class="num" onclick="Mr()">MR</span>
+            <span class="num" onclick="Mp()">M+</span>
+            <span class="num" onclick="Mm()">M-</span>
+            <span class="num" onclick="addsymbol('3.14159265')">π</span>
+            <span class="num" onclick="addsymbol('2.71828182')">e</span>
+            <span class="num" onclick="power()">x²</span>
+            <span class="num" onclick="sqrt()">√</span>
+            <span class="num" onclick="addsymbol('/')">/</span>
+            <span class="num" onclick="addsymbol('*')">*</span>
+            <span class="num" onclick="addsymbol('(')">(</span>
+            <span class="num" onclick="addsymbol(')')">)</span>
+            <span class="num" onclick="addsymbol('7')">7</span>
+            <span class="num" onclick="addsymbol('8')">8</span>
+            <span class="num" onclick="addsymbol('9')">9</span>
+            <span class="num" onclick="addsymbol('-')">-</span>
+            <span class="num" onclick="addsymbol('4')">4</span>
+            <span class="num" onclick="addsymbol('5')">5</span>
+            <span class="num" onclick="addsymbol('6')">6</span>
+            <span class="num plus" onclick="addsymbol('+')">+</span>
+            <span class="num" onclick="addsymbol('1')">1</span>
+            <span class="num" onclick="addsymbol('2')">2</span>
+            <span class="num" onclick="addsymbol('3')">3</span>
+            <span class="num" onclick="addsymbol('0')">0</span>
+            <span class="num" onclick="addsymbol('00')">00</span>
+            <span class="num" onclick="addsymbol('.')">.</span>
+            <span class="num equal" onclick="equal()">=</span>
+        </form>
+        <div class="history">
+            <h1>History</h1>
+            <div id="hist">
+                <button onclick="clearhist()">Clear</button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
